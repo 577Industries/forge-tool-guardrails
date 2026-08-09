@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **This repository is archived. Development moved to [`forge-os-libs`](https://github.com/577Industries/forge-os-libs).**
+>
+> The npm package is unchanged and still maintained — `npm i @577-industries/tool-guardrails` continues to work exactly as before. Only the source location moved; releases now ship from [`packages/tool-guardrails`](https://github.com/577Industries/forge-os-libs/tree/main/packages/tool-guardrails).
+>
+> This repo stays online read-only so existing links, the `v1.0.0` release, and issue history keep resolving. Full commit history was carried over with `git subtree`, so `git log packages/tool-guardrails` in the new repo shows this repository's history in place.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/577Industries/.github/main/brand/out/wordmark-dark.svg">
   <img alt="577 Industries" height="44" src="https://raw.githubusercontent.com/577Industries/.github/main/brand/out/wordmark-light.svg">
